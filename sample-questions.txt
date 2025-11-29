@@ -1,0 +1,29 @@
+Q: What is the capital of France?
+A: Berlin
+B: Madrid
+*C: Paris
+D: Rome
+
+Q: Which planet is known as the Red Planet?
+*A: Mars
+B: Venus
+C: Jupiter
+D: Saturn
+
+Q: What is the largest mammal in the world?
+A: Elephant
+*B: Blue Whale
+C: Giraffe
+D: Hippopotamus
+
+Q: Which element has the chemical symbol 'O'?
+A: Gold
+B: Oxygen
+*C: Osmium
+D: Oganesson
+
+Q: Who painted the Mona Lisa?
+A: Vincent van Gogh
+B: Pablo Picasso
+*C: Leonardo da Vinci
+D: Michelangelo
